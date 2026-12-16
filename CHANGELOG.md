@@ -4,6 +4,10 @@ All notable changes to the **meetuphsi-personalfinance** project will be documen
 
 ## [Unreleased]
 
+### Documentation
+
+- Add the input validation and sanitization standard (`docs/compliance/input-validation-and-sanitization.md`), index it in `DOCS_INDEX.md`, and point to it from `AGENTS.md`.
+
 ### Security
 
 - Nilai kunci API dan token dikeluarkan dari berkas konfigurasi MCP agent; diganti rujukan variabel lingkungan dan dicatat di README.
