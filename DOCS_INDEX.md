@@ -64,6 +64,7 @@ Welcome to the meetuphsi-personalfinance documentation. This file provides navig
 |----------|-------------|
 | `docs/compliance/security.md` | Security guidelines |
 | `docs/compliance/privacy.md` | Privacy and data protection |
+| `docs/compliance/input-validation-and-sanitization.md` | Input validation and sanitization standard |
 
 ---
 
